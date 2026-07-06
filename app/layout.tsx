@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     apple: BRAND.logo,
   },
   verification: {
-    google: "google2cb2fe5918be3fe5.html", 
+    google: "Ylogy93HeWz1E02zZY612edhI4fpJWCwkdXkZqqZR0w", 
   },
 };
 
