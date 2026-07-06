@@ -37,6 +37,9 @@ export const metadata: Metadata = {
     icon: BRAND.logo,
     apple: BRAND.logo,
   },
+  verification: {
+    google: "google2cb2fe5918be3fe5.html", 
+  },
 };
 
 export default function RootLayout({
